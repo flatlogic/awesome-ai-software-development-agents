@@ -47,6 +47,7 @@ Some tools may include builder-style features, but only if they provide agent-dr
 
 | Tool | Link | Interface | Category | Description | Pricing |
 |---|---|---|---|---|---|
+| AI-Driven Dev | https://github.com/ai-driven-dev/framework | CLI / IDE | Agent Framework | AI-Driven Development framework that helps engineering teams go from idea to draft pull request. It applies harness engineering to carry project context and standardize delivery across AI coding tools in new and legacy codebases. | Free |
 | Aider | https://github.com/Aider-AI/aider | CLI | CLI Agent | Terminal agent that edits/refactors codebases and iterates fast with LLMs | Free |
 | AppWizzy | https://appwizzy.com/ | Cloud | Agent Platform | Professional vibe-coding platform for SaaS, CRM, ERP, and other web apps and sites | Free + Premium |
 | Base44 | https://base44.com/ | Cloud | App Builder | Build fully-functional apps with AI (builder-first workflow) | Free |
