@@ -58,6 +58,7 @@ Some tools may include builder-style features, but only if they provide agent-dr
 | Continue | https://www.continue.dev/ | IDE + CI | IDE Agent | Configurable IDE agent plus agents-on-PR / review workflows | Free + Premium |
 | Create.xyz | https://create.xyz/ | Cloud | App Builder | No-code web app builder using AI from text/images | Free + Premium |
 | Cursor (Agent) | https://cursor.com/ | IDE | IDE Agent | Agent mode in IDE: edits repo, runs terminal commands, searches codebase | Premium |
+| CycleCode | https://vedacarrier.com/en/tools/cyclecode | Desktop | Agent Orchestrator | Coordinates coding agents in Git worktrees and presents diffs and validation results for human review | Free base edition, AI provider fees may apply |
 | Databutton | https://databutton.com/ | Cloud | App Builder | Full-cycle AI app developer (planning, coding, deployment) | Premium |
 | Devika | https://github.com/stitionai/devika | Cloud / OSS | Autonomous Agent | Devin-style agent: plans, browses, and codes toward a goal | Free |
 | Devin AI | https://devin.ai/ | Cloud | Autonomous Agent | Autonomous AI software engineer handling complete tasks | Premium |
