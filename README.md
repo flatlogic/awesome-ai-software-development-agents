@@ -52,6 +52,7 @@ Some tools may include builder-style features, but only if they provide agent-dr
 | Base44 | https://base44.com/ | Cloud | App Builder | Build fully-functional apps with AI (builder-first workflow) | Free |
 | Bolt.new | https://bolt.new/ | Cloud | IDE Agent | Full-stack browser-based IDE with conversational AI coding & deployment | Free |
 | Claude Code | https://www.claude.com/claude-code | CLI | CLI Agent | Agentic coding tool for terminal/IDE; manages large codebases and automates routine dev tasks | Premium |
+| ClickHouse Loom | https://github.com/ClickHouse/loom | CLI + MCP + Web | Context Plane / Memory | The context plane for coding agents: memory, code, and docs linked on one self-hosted server so lessons follow your code and get flagged when it changes | Free (Apache-2.0) |
 | Cline | https://github.com/cline/cline | IDE | IDE Agent | VS Code agent that plans, runs commands, and makes multi-file edits | Free + Premium |
 | Co.dev | https://co.dev/ | Cloud | App Builder | AI-generated Next.js & Supabase apps from text prompts | Free + Premium |
 | Codex (OpenAI) | https://openai.com/codex | CLI + Cloud | Agent | Cloud software-engineering agent (in ChatGPT) with companion Codex CLI for terminal-first work | Premium |
