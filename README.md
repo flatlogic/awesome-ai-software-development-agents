@@ -79,6 +79,7 @@ Some tools may include builder-style features, but only if they provide agent-dr
 | OpenDevin | https://github.com/AI-App/OpenDevin.OpenDevin | Cloud / OSS | Autonomous Agent | Open-source “Devin-like” autonomous engineer project | Free |
 | OpenHands | https://github.com/OpenHands/OpenHands | SDK / CLI | Agent Framework | Framework/ecosystem for building and running software engineering agents | Free |
 | Orkas | https://github.com/Orkas-AI/Orkas | Desktop | Multi-Agent System | Local-first workspace that coordinates specialist coding agents across real projects | Free |
+| PodGents | https://github.com/podgents/podgents | Self-hosted / CLI | Multi-Agent System | Source-available multi-agent workspace turning 31+ coding CLIs (Claude Code, Codex, Gemini CLI, OpenCode, etc.) into a team with a spatial console, multi-cluster Kubernetes delivery, and 24/7 Auto-Ops | Free |
 | Probz AI | https://probz.ai/ | Cloud | App Builder | No-code AI builder for CRUD apps and internal tools | Premium |
 | Replit (Agent) | https://replit.com/ | Cloud | IDE Agent | Online IDE with conversational AI agent | Free + Premium |
 | Smol Developer | https://github.com/smol-ai/developer | CLI | CLI Agent | Minimalist agent for rapid code generation and iteration | Free |
