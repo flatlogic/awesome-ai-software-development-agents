@@ -81,6 +81,7 @@ Some tools may include builder-style features, but only if they provide agent-dr
 | Orkas | https://github.com/Orkas-AI/Orkas | Desktop | Multi-Agent System | Local-first workspace that coordinates specialist coding agents across real projects | Free |
 | Probz AI | https://probz.ai/ | Cloud | App Builder | No-code AI builder for CRUD apps and internal tools | Premium |
 | Replit (Agent) | https://replit.com/ | Cloud | IDE Agent | Online IDE with conversational AI agent | Free + Premium |
+| Seele AI | [seeles.ai](https://www.seeles.ai/) | Cloud | App Builder | Generates game code and assets from prompts and lets developers iterate on gameplay in chat | Free + Premium |
 | Smol Developer | https://github.com/smol-ai/developer | CLI | CLI Agent | Minimalist agent for rapid code generation and iteration | Free |
 | SWE-agent | https://github.com/SWE-agent/SWE-agent | CLI | Autonomous Agent | Autonomous agent that fixes real GitHub issues/repos (SWE-bench oriented) | Free |
 | ToolJet | https://tooljet.com/ | Cloud | Low-Code Platform | AI-enhanced low-code platform for internal tools | Free + Premium |
