@@ -55,6 +55,7 @@ Some tools may include builder-style features, but only if they provide agent-dr
 | Cline | https://github.com/cline/cline | IDE | IDE Agent | VS Code agent that plans, runs commands, and makes multi-file edits | Free + Premium |
 | Co.dev | https://co.dev/ | Cloud | App Builder | AI-generated Next.js & Supabase apps from text prompts | Free + Premium |
 | Codex (OpenAI) | https://openai.com/codex | CLI + Cloud | Agent | Cloud software-engineering agent (in ChatGPT) with companion Codex CLI for terminal-first work | Premium |
+| codex go | https://github.com/chongyangzhang92-hub/codex-go | Mobile + CLI | Mobile Coding Agent | On-device Android Codex CLI with Skydive-grade real-time voice & isolated background virtual screens on any model (no ChatGPT login required), self-compiling source, plus iOS & HarmonyOS apps | Free (BYOK) |
 | Continue | https://www.continue.dev/ | IDE + CI | IDE Agent | Configurable IDE agent plus agents-on-PR / review workflows | Free + Premium |
 | Create.xyz | https://create.xyz/ | Cloud | App Builder | No-code web app builder using AI from text/images | Free + Premium |
 | Cursor (Agent) | https://cursor.com/ | IDE | IDE Agent | Agent mode in IDE: edits repo, runs terminal commands, searches codebase | Premium |
