@@ -87,6 +87,7 @@ Some tools may include builder-style features, but only if they provide agent-dr
 | Windsurf | https://windsurf.com/editor | IDE | IDE Agent | Agentic IDE focused on fast iterate/build loop | Free + Premium |
 
 ---
+| Alook | [alook.ai/multiplayer-ai](https://alook.ai/multiplayer-ai) | Open-source (Apache-2.0) multiplayer team chat workspace where teammates collaborate with local coding agents (Claude Code, Codex, OpenCode, Cursor CLI, Gemini CLI) in shared rooms without cloud sandboxes or token markups. | Free + Premium |
 
 ## 🚀 [How to Contribute](https://github.com/flatlogic/awesome-ai-software-development-agents/blob/master/contributing.md)
 
