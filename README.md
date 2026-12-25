@@ -56,6 +56,7 @@ Some tools may include builder-style features, but only if they provide agent-dr
 | Co.dev | https://co.dev/ | Cloud | App Builder | AI-generated Next.js & Supabase apps from text prompts | Free + Premium |
 | Codex (OpenAI) | https://openai.com/codex | CLI + Cloud | Agent | Cloud software-engineering agent (in ChatGPT) with companion Codex CLI for terminal-first work | Premium |
 | Continue | https://www.continue.dev/ | IDE + CI | IDE Agent | Configurable IDE agent plus agents-on-PR / review workflows | Free + Premium |
+| Coppice | https://getcoppice.app | Desktop / GUI | Multi-Agent System | Local desktop app that runs Claude Code, Codex, Cursor and other agent CLIs side by side on one board, with plan approval and in-app diff review | Free |
 | Create.xyz | https://create.xyz/ | Cloud | App Builder | No-code web app builder using AI from text/images | Free + Premium |
 | Cursor (Agent) | https://cursor.com/ | IDE | IDE Agent | Agent mode in IDE: edits repo, runs terminal commands, searches codebase | Premium |
 | Databutton | https://databutton.com/ | Cloud | App Builder | Full-cycle AI app developer (planning, coding, deployment) | Premium |
