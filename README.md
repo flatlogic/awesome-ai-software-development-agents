@@ -85,6 +85,7 @@ Some tools may include builder-style features, but only if they provide agent-dr
 | SWE-agent | https://github.com/SWE-agent/SWE-agent | CLI | Autonomous Agent | Autonomous agent that fixes real GitHub issues/repos (SWE-bench oriented) | Free |
 | ToolJet | https://tooljet.com/ | Cloud | Low-Code Platform | AI-enhanced low-code platform for internal tools | Free + Premium |
 | Windsurf | https://windsurf.com/editor | IDE | IDE Agent | Agentic IDE focused on fast iterate/build loop | Free + Premium |
+| Plex AI | https://github.com/pnetcloud/plex-ai | CLI | Agent orchestration | Configures specialist coding agents with per-role model profiles and validates task handoffs | Free (MIT), host model access separate |
 
 ---
 
