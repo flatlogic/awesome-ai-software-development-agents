@@ -48,6 +48,7 @@ Some tools may include builder-style features, but only if they provide agent-dr
 | Tool | Link | Interface | Category | Description | Pricing |
 |---|---|---|---|---|---|
 | Aider | https://github.com/Aider-AI/aider | CLI | CLI Agent | Terminal agent that edits/refactors codebases and iterates fast with LLMs | Free |
+| Align | https://github.com/kevinflynn0503/align | Desktop | Multi-Agent System | Coordinates installed coding agents on Apple Silicon Macs using a versioned task tree, isolated Git worktrees and pre-merge diff review | Free (provider fees may apply) |
 | AppWizzy | https://appwizzy.com/ | Cloud | Agent Platform | Professional vibe-coding platform for SaaS, CRM, ERP, and other web apps and sites | Free + Premium |
 | Base44 | https://base44.com/ | Cloud | App Builder | Build fully-functional apps with AI (builder-first workflow) | Free |
 | Bolt.new | https://bolt.new/ | Cloud | IDE Agent | Full-stack browser-based IDE with conversational AI coding & deployment | Free |
