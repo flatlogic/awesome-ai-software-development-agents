@@ -51,6 +51,7 @@ Some tools may include builder-style features, but only if they provide agent-dr
 | AppWizzy | https://appwizzy.com/ | Cloud | Agent Platform | Professional vibe-coding platform for SaaS, CRM, ERP, and other web apps and sites | Free + Premium |
 | Base44 | https://base44.com/ | Cloud | App Builder | Build fully-functional apps with AI (builder-first workflow) | Free |
 | Bolt.new | https://bolt.new/ | Cloud | IDE Agent | Full-stack browser-based IDE with conversational AI coding & deployment | Free |
+| Veselo AI | https://veselo.ai/en/ | API / MCP / CLI | Coding Infrastructure | Unified OpenAI (`/v1`) & Anthropic (`/v1/messages`) gateway (306+ models) + OAuth 2.1 remote MCP server + OpenCode/Claude Code CLI helper | Pay-as-you-go |
 | Claude Code | https://www.claude.com/claude-code | CLI | CLI Agent | Agentic coding tool for terminal/IDE; manages large codebases and automates routine dev tasks | Premium |
 | Cline | https://github.com/cline/cline | IDE | IDE Agent | VS Code agent that plans, runs commands, and makes multi-file edits | Free + Premium |
 | Co.dev | https://co.dev/ | Cloud | App Builder | AI-generated Next.js & Supabase apps from text prompts | Free + Premium |
